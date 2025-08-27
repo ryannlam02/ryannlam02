@@ -1,10 +1,10 @@
 # Hi, I'm Ryan 😃
 
-🙋‍♂️: I am a highly motivated and detail-oriented individual who always strives to do my absolute best and support others. I currently seek real-world experience where I can leave a lasting impact.<br/>
+🙋‍♂️: I am a highly motivated and detail-oriented individual who always strives to do my absolute best and support others.<br/>
 
 🎓: I graduated from the University of Virginia in May 2025, with a Bachelor's Degree in Computer Science.<br/>
 
-![Linkedin](https://i.sstatic.net/gVE0j.png): I'd love to connect! Feel free to reach me on LinkedIn at https://www.linkedin.com/in/ryan-lam-175a80231/.<br/>
+ ![Linkedin](https://i.sstatic.net/gVE0j.png): I'd love to connect! Feel free to reach me on LinkedIn at https://www.linkedin.com/in/ryan-lam-175a80231/.<br/>
 
 
 # 💻 Tech Stack:
